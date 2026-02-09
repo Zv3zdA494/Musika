@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Kelly+Slab&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kelly Slab";
+}
+
+header {
+    background: url(img/img/banner.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top right;
+    padding: 30.7vh 2.5wv;
+}
+
+header h1 {
+    font-size: 32px;
+    text-shadow: white 0 0 2px;
+}
+
+header h2 {
+    font-size: 32px;
+    margin: 10% 0;
+    width: 40.1%; 
+    text-shadow: white 0 0 2px;
+}
+
+main h2 {
+    border: 3px solid black;
+    padding: 1% 4%;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.artist {
+    display: inline-block;
+    width: 49%;
+    padding: 2% 0;
+    border: 3px solid black;
+    margin: 2px;
+}
+
+.text {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+}
+
+.image {
+    display: inline-block;
+    width: 50%;
+    img {
+        width: 100%;
+    }
+    vertical-align: top;
+}
+
+footer {
+    text-align: center;
+    width: 99%;
+    padding: 100px;
+    border: 3px solid black
+}
+
+@media (max-width: 800px) {
+    .artist {
+        width: 100%;
+        text-align: center;
+    }
+}
